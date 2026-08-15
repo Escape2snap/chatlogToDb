@@ -1,0 +1,7 @@
+# 编译产物
+chatlog2db
+chatlog2db.exe
+
+# 数据库与数据文件
+*.db
+*.xlsx
